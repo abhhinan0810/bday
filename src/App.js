@@ -1,4 +1,4 @@
-import logo from './logo.svg';
+
 import './App.css';
 
   import { useState, useEffect } from "react";
@@ -34,7 +34,7 @@ export default function App() {
       setBgIndex((p) => (p + 1) % gradients.length);
     }, 800);
     return () => clearInterval(i);
-  }, []);
+  }, [gradients.length]);
 
   const spawn = (emoji, count = 40) => {
     const arr = Array.from({ length: count }).map(() => ({
